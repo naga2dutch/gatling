@@ -1,0 +1,18 @@
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 https://maven.apache.org/xsd/settings-1.0.0.xsd">
+   <mirrors>
+        <mirror>
+            <id>P38627-incoming-maven-only</id>
+            <url>https://pkgs.dev.azure.com/INGCDaaS/IngOne/_packaging/P38627-incoming-maven-only/maven/v1</url>
+            <mirrorOf>*</mirrorOf>
+        </mirror>
+    </mirrors>
+	<proxies>
+        <proxy>
+            <active>true</active>
+            <protocol>http</protocol>
+            <host>giba-proxy.wps.ing.net</host>
+            <port>8090</port>
+            <nonProxyHosts>*.ing.net|*.intranet</nonProxyHosts>
+        </proxy>
+    </proxies>
+</settings>

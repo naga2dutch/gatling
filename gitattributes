@@ -1,0 +1,7 @@
+# Mark certificate and binary files as binary
+# This prevents the Replace Tokens pipeline task from scanning and corrupting them
+src/test/resources/*.jks binary
+src/test/resources/*.pfx binary
+src/test/resources/*.p12 binary
+src/test/resources/*.cer binary
+src/test/resources/*.crt binary
